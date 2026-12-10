@@ -42,13 +42,6 @@ Yapay zekâ, NLP / makine öğrenmesi ve veri bilimi üzerine çalışmalarım v
 
 [![E-posta](https://img.shields.io/badge/E--posta-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:iletisimemrekaratas@gmail.com)
 
-<!-- Commit geçmişinden oluşan yılan animasyonu (GitHub Actions ile üretilir) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ernre/ernre/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Commit yılanı" src="https://raw.githubusercontent.com/ernre/ernre/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
 
 <!-- GitHub istatistikleri -->
 <p align="center">
